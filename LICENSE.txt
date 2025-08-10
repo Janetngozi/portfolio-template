@@ -1,0 +1,295 @@
+Professional Usage Terms
+
+
+Portfolio Template License Agreement
+Effective Date: [DATE]
+Template Name: Modern Portfolio Template
+Version: 1.0
+
+📋 License Summary
+This Portfolio Template is licensed for both personal and commercial use with the following key permissions:
+✅ ALLOWED:
+
+Personal portfolio websites
+Client projects (unlimited)
+Commercial websites
+Modifications and customizations
+Reselling customized versions to clients
+
+❌ NOT ALLOWED:
+
+Redistributing the original template
+Selling the template as-is
+Claiming original authorship
+Removing copyright notices
+
+
+📜 Full License Terms
+1. GRANT OF LICENSE
+Subject to the terms of this Agreement, you are granted a non-exclusive, worldwide license to:
+a) Personal Use:
+
+Create unlimited personal portfolio websites
+Modify the template for your own use
+Host on any platform of your choice
+
+b) Commercial Use:
+
+Create websites for clients (unlimited projects)
+Charge clients for customization services
+Use in commercial applications
+Include in your service offerings
+
+c) Modification Rights:
+
+Customize colors, content, and styling
+Add or remove sections
+Integrate with third-party services
+Create derivative works for end-use
+
+2. RESTRICTIONS
+You may NOT:
+a) Redistribution:
+
+Sell, distribute, or give away the original template
+Share the source files with others
+Include in template marketplaces or directories
+Make available for download as a template
+
+b) Sublicensing:
+
+Grant these license rights to others
+Create competing template products
+Package and sell as a template
+
+c) Attribution:
+
+Remove or modify copyright notices
+Claim original authorship of the template
+Present the base template as your own creation
+
+3. OWNERSHIP
+a) Template Ownership:
+
+Original template design and code remains property of [YOUR NAME/COMPANY]
+You receive usage rights, not ownership transfer
+License is non-transferable between parties
+
+b) Your Content:
+
+You own all content you add (text, images, projects)
+You own customizations and modifications
+You retain rights to your final customized website
+
+4. ATTRIBUTION REQUIREMENTS
+Required Attribution:
+html<!-- Keep this comment in your final code -->
+<!-- Portfolio template by [YOUR NAME] - Original template design -->
+Optional (Appreciated) Attribution:
+
+Small footer link: "Template by [YOUR NAME]"
+Social media mention when sharing your portfolio
+Testimonial if you're happy with the template
+
+5. COMMERCIAL USE DETAILS
+Client Projects:
+
+✅ Use for unlimited client websites
+✅ Charge for customization services
+✅ Include customization time in project fees
+✅ Deliver final product to clients
+
+What You Can Charge For:
+
+Customization and setup services
+Content creation and optimization
+Design modifications
+Deployment and hosting setup
+Maintenance and updates
+
+What You Cannot Do:
+
+Sell the template files themselves
+Offer the template as a standalone product
+Create competing template businesses
+
+6. TECHNICAL SUPPORT
+Included Support:
+
+✅ Documentation and guides provided
+✅ File structure explanations
+✅ Basic customization instructions
+
+Not Included:
+
+❌ Free one-on-one support
+❌ Custom development services
+❌ Hosting or deployment assistance
+❌ Content creation help
+
+Extended Support:
+
+Available as separate paid service
+Contact [SUPPORT EMAIL] for rates
+Priority support packages available
+
+7. UPDATES AND VERSIONS
+Update Policy:
+
+Free updates for minor versions (1.0 → 1.x)
+Discounted upgrades for major versions (1.x → 2.x)
+Updates delivered to original purchase email
+No obligation to update existing projects
+
+Backward Compatibility:
+
+Best effort to maintain compatibility
+Migration guides provided when needed
+Legacy versions remain licensed
+
+8. WARRANTY AND LIABILITY
+LIMITED WARRANTY:
+
+Template is provided "AS IS"
+No warranty of merchantability or fitness
+No guarantee of bug-free operation
+Use at your own risk
+
+LIABILITY LIMITATION:
+
+Maximum liability limited to purchase price
+No liability for indirect or consequential damages
+No liability for lost profits or data
+User responsible for backup and security
+
+Your Responsibilities:
+
+Test thoroughly before going live
+Backup your customizations
+Ensure compliance with applicable laws
+Maintain security of your implementations
+
+9. REFUND POLICY
+Refund Eligibility (within 30 days):
+
+✅ Template doesn't work as described
+✅ Major technical issues preventing use
+✅ Accidental duplicate purchase
+
+Non-Refundable:
+
+❌ Changed mind or different requirements
+❌ Lack of technical skills
+❌ Compatibility issues with hosting
+❌ After 30 days from purchase
+
+Refund Process:
+
+Contact [SUPPORT EMAIL] within 30 days
+Provide purchase details and reason
+Allow 5-7 business days for processing
+Refund issued to original payment method
+
+10. VIOLATION CONSEQUENCES
+License Violations:
+
+Immediate license termination
+Legal action for damages
+DMCA takedown notices
+Cease and desist orders
+
+Reporting Violations:
+
+Email: [LEGAL EMAIL]
+Include evidence of violation
+Response within 48 hours
+Confidential investigation process
+
+11. GOVERNING LAW
+Jurisdiction:
+
+Governed by laws of [YOUR JURISDICTION]
+Disputes resolved in [YOUR LOCATION] courts
+English language version controls
+Arbitration preferred for small claims
+
+12. CONTACT INFORMATION
+License Questions:
+
+Email: [LICENSE EMAIL]
+Response time: 2-3 business days
+Include purchase details in inquiry
+
+Technical Support:
+
+Email: [SUPPORT EMAIL]
+Documentation: [DOCS URL]
+Community: [COMMUNITY URL]
+
+Business Inquiries:
+
+Email: [BUSINESS EMAIL]
+Custom development available
+Volume licensing options
+
+
+🤝 FAIR USE GUIDELINES
+Recommended Practices:
+For Your Portfolio:
+
+Customize significantly to reflect your style
+Add your own content and personality
+Make the design uniquely yours
+Credit is appreciated but not required
+
+For Client Work:
+
+Explain the template foundation to clients
+Focus on customization value-add
+Charge for your services, not the template
+Deliver a unique final product
+
+For Community:
+
+Share your customizations and tips
+Help others with customization questions
+Provide feedback for template improvements
+Respect the original creator's work
+
+Spirit of the License:
+This license is designed to:
+
+Enable your business success
+Protect the creator's interests
+Foster a respectful community
+Encourage creative customization
+
+
+📝 ACKNOWLEDGMENT
+By downloading, installing, or using this Portfolio Template, you acknowledge that you have read, understood, and agree to be bound by all terms and conditions of this License Agreement.
+Purchase Details:
+
+Purchase Date: [AUTO-FILLED]
+License Number: [AUTO-GENERATED]
+Licensee: [CUSTOMER NAME]
+Email: [CUSTOMER EMAIL]
+
+Template Information:
+
+Template: Modern Portfolio Template
+Version: 1.0
+License Type: Personal & Commercial Use
+Validity: Perpetual (subject to terms)
+
+
+© 2025 [YOUR NAME/COMPANY]. All rights reserved.
+This license agreement was last updated on [DATE] and may be subject to updates. Users will be notified of significant changes via email.
+
+📞 Questions?
+If you have any questions about this license or need clarification on usage rights, please don't hesitate to reach out:
+
+General Questions: [GENERAL EMAIL]
+License Clarification: [LICENSE EMAIL]
+Business Inquiries: [BUSINESS EMAIL]
+
+We're here to help you succeed with your portfolio! 🚀
